@@ -3,10 +3,10 @@
   <component name="AdditionalModuleElements">
     <content url="file://$MODULE_DIR$" dumb="true">
       <excludeFolder url="file://$MODULE_DIR$/in" />
-      <excludeFolder url="file://$MODULE_DIR$/in_parts" />
-      <excludeFolder url="file://$MODULE_DIR$/json-validate.iml" />
-      <excludeFolder url="file://$MODULE_DIR$/json-validate-3.0.1-uber.jar" />
       <excludeFolder url="file://$MODULE_DIR$/in-pr" />
+      <excludeFolder url="file://$MODULE_DIR$/in_parts" />
+      <excludeFolder url="file://$MODULE_DIR$/json-validate-3.0.1-uber.jar" />
+      <excludeFolder url="file://$MODULE_DIR$/json-validate.iml" />
     </content>
   </component>
 </module>
